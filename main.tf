@@ -9,7 +9,7 @@ terraform {
 
 module "apigw" {
   source  = "armorfret/apigw-lambda/aws"
-  version = "0.11.3"
+  version = "0.11.4"
 
   source_bucket  = var.lambda_bucket
   source_version = var.lambda_version
